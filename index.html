@@ -1,0 +1,280 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ritesh Vichare - Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f6f8fc;
+      color: #222;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    nav {
+      background: #ffffff;
+      border-bottom: 1px solid #dfe5f0;
+      padding: 18px 0;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #4f46e5;
+    }
+
+    nav a {
+      margin-left: 20px;
+      color: #333;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: #666; }
+
+    .hero {
+      background: #ffffff;
+      padding: 90px 0;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin: 0 0 10px;
+    }
+
+    .hero h1 span { color: #6366f1; }
+
+    .hero p {
+      color: #666;
+      font-size: 17px;
+      margin: 0 auto 25px;
+      max-width: 560px;
+      line-height: 1.6;
+    }
+
+    .button {
+      display: inline-block;
+      background: #4f46e5;
+      color: white;
+      padding: 11px 18px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    section { padding: 65px 0; }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .intro {
+      color: #666;
+      line-height: 1.7;
+      max-width: 650px;
+    }
+
+    .about {
+      background: #eef2ff;
+    }
+
+    .skills {
+      margin-top: 22px;
+    }
+
+    .skill {
+      display: inline-block;
+      background: #ffffff;
+      border: 1px solid #d9def0;
+      padding: 8px 12px;
+      margin: 5px 4px 5px 0;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .projects {
+      background: #ffffff;
+    }
+
+    .project-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 30px;
+    }
+
+    .project {
+      border: 1px solid #ddd;
+      background: #fbfbff;
+      padding: 20px;
+      border-radius: 6px;
+    }
+
+    .project h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    .project p {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .project a {
+      color: #4f46e5;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      color: #666;
+      margin-bottom: 22px;
+    }
+
+    footer {
+      background: #252b3a;
+      color: #b8bfd1;
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      .nav a { margin-left: 10px; }
+      .hero h1 { font-size: 38px; }
+      .project-list { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 500px) {
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="container nav">
+      <div class="logo">Ritesh</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="container">
+      <h1>Hi, I'm <span>Ritesh.</span></h1>
+      <p>
+        I'm a beginner web developer learning HTML, CSS, JavaScript and Python.
+        I enjoy making small projects and learning new things.
+      </p>
+      <a class="button" href="#projects">See My Projects</a>
+    </div>
+  </div>
+
+  <section class="about" id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p class="intro">
+        I'm currently learning web development and programming. I started
+        by making simple websites and small applications. My goal is to
+        improve my skills by building more projects.
+      </p>
+
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Python</span>
+        <span class="skill">Web Development</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2>My Projects</h2>
+      <p class="intro">Here are some of the projects I have made while learning.</p>
+
+      <div class="project-list">
+
+        <div class="project">
+          <h3>Calculator</h3>
+          <p>
+            A basic calculator made using HTML, CSS and JavaScript.
+          </p>
+          <a href="https://animated-syrniki-a45f9d.netlify.app/" target="_blank" rel="noopener">View Project →</a>
+        </div>
+
+        <div class="project">
+          <h3>Cat Donation Website</h3>
+          <p>
+            A simple website made to help people learn about cat donations
+            and support the cause.
+          </p>
+          <a href="https://calculaterritz.netlify.app/" target="_blank" rel="noopener">View Project →</a>
+        </div>
+
+        <div class="project">
+          <h3>Portfolio Website</h3>
+          <p>
+            My personal portfolio website where I can show my skills and
+            projects as I continue learning.
+          </p>
+          <a href="#contact">This Website</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <p>If you want to get in touch, you can email me.</p>
+      <a class="button" href="mailto:your-email@example.com">Email Me</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Ritesh Vichare
+  </footer>
+
+  <script>
+    function showMessage(project) {
+      event.preventDefault();
+      alert(project + " link will be added soon.");
+    }
+  </script>
+
+</body>
+</html>
